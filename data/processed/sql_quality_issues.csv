@@ -1,0 +1,9 @@
+﻿field,issue_type,issue_count
+brand,brand_alias,2235
+category,category_alias,1681
+brand,inferred_from_name,945
+stock,negative_number,838
+category,inferred_from_name,745
+record,business_duplicate,180
+price,price_outlier_iqr,118
+price,invalid_price,96
