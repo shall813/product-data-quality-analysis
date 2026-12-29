@@ -91,8 +91,8 @@ product-data-quality-analysis/
 ├── docs/
 │   ├── data_dictionary.md         # 字段与质量标记说明
 │   └── images/                    # Dashboard 截图
-│       ├── dashboard.png
-│       └── cleaning_result.png
+│       ├── dashboard-overview.png
+│       └── dashboard-issue-log.png
 ├── reports/
 │   ├── data_quality_report.md     # 数据质量报告
 │   └── summary.json
@@ -129,7 +129,7 @@ product-data-quality-analysis/
 
 ### 为什么不用机器学习自动分类？
 
-三天项目更适合可解释的字典和关键词规则。真实业务中，品牌与分类属于主数据，应先建立标准字典；规则覆盖不了的记录进入人工复核队列，再逐步扩展字典。
+当前阶段更适合可解释的字典和关键词规则。真实业务中，品牌与分类属于主数据，应先建立标准字典；规则覆盖不了的记录进入人工复核队列，再逐步扩展字典。
 
 ### 为什么要输出问题日志？
 
