@@ -1,0 +1,28 @@
+{
+  "before": {
+    "rows": 3180,
+    "columns": 11,
+    "missing_cells": 3515,
+    "missing_brand": 945,
+    "missing_category": 745,
+    "exact_duplicates": 0,
+    "duplicate_product_ids": 0,
+    "invalid_prices": 96,
+    "extreme_prices": 17
+  },
+  "after": {
+    "rows": 3000,
+    "removed_duplicates": 180,
+    "unknown_brand": 0,
+    "unknown_category": 0,
+    "price_imputed": 200,
+    "issue_records": 7610
+  },
+  "quality_score": {
+    "completeness": 100.0,
+    "uniqueness": 100.0,
+    "validity": 93.3,
+    "consistency": 100.0,
+    "overall": 98.3
+  }
+}
